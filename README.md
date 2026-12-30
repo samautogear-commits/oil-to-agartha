@@ -14,7 +14,7 @@ You are in a giant cave full of oil. The humans up top think the world is just r
 - Everything important is spoken out loud, with jokes
 - The game saves by itself
 
-**[Free download for Windows](https://github.com/samautogear-commits/oil-to-agartha/releases/download/v0.1/OilToAgartha-0.1.zip)** · [all versions](https://github.com/samautogear-commits/oil-to-agartha/releases)
+**[Play in the browser](https://samautogear-commits.github.io/oil-to-agartha-web/)** · **[Free download for Windows](https://github.com/samautogear-commits/oil-to-agartha/releases/download/v0.2/OilToAgartha-0.2.zip)** · [all versions](https://github.com/samautogear-commits/oil-to-agartha/releases)
 
 | | |
 |---|---|
